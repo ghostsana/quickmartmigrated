@@ -1,0 +1,6 @@
+{
+  "name": "stashdb",
+  "version": "1.4.0",
+  "description": "Tiny in-memory document store.",
+  "main": "index.js"
+}

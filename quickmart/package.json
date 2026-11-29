@@ -1,0 +1,14 @@
+{
+  "name": "quickmart",
+  "version": "1.0.0",
+  "description": "QuickMart - small store backend migrated to stashdb 2.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js",
+    "docs": "node docs/server.js"
+  },
+  "dependencies": {
+    "stashdb": "file:./vendor/stashdb-2.0.0"
+  }
+}

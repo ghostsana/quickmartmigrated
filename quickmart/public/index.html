@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickMart</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><h1>QuickMart</h1><p>Inventory &amp; orders</p></header>
+  <main>
+    <section>
+      <h2>Products</h2>
+      <div class="controls">
+        <select id="category">
+          <option value="">All categories</option>
+          <option>grocery</option>
+          <option>stationery</option>
+          <option>electronics</option>
+          <option>household</option>
+        </select>
+        <select id="sort">
+          <option value="id">Default order</option>
+          <option value="name">Name</option>
+          <option value="price">Price</option>
+          <option value="stock">Stock</option>
+        </select>
+        <button id="prev">Prev</button>
+        <span id="page">1</span>
+        <button id="next">Next</button>
+      </div>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Category</th><th>Price</th><th>Stock</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Low stock</h2>
+      <ul id="low"></ul>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
